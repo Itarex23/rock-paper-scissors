@@ -1,0 +1,49 @@
+.rps-div{
+   
+    height: 500px;
+    width: 500px;
+    border: solid 5px rgb(171, 121, 121) ;
+    background-color: rgb(12, 12, 12);
+    color: white;
+    text-align: center;
+}
+body{
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+}
+
+.move-image{
+    height: 50px;
+}
+
+.button-move{
+    background-color: transparent;
+    height: 110px;
+    width: 110px;
+    border: sold 3px white;
+    border-radius: 60px;
+
+}
+.dom-result{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-transform: uppercase;
+}
+.dom-scores{
+    font-family: sans-serif;
+    font-size: 15px;
+    color: azure;
+}
+
+.reset-button{
+    height: 30px;
+    width: 70px;
+    font-size: 15px;
+    border: none ;
+    border-radius: 20px;
+    background-color: rgb(215, 135, 117);
+
+}
+

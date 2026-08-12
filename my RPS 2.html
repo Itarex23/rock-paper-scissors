@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My RPS</title>
+     <link rel="stylesheet" href="My RPS subfile/css my rps.css">
+</head>
+<body>
+    <div class="rps-div">
+            <H1>ROCK PAPER SCISSORS</H1>
+        
+        <button onclick="
+            computerMove();
+            gameResult('rock');" class="button-move">
+
+            <img src="img/rock-emoji.png" alt="rock" class="move-image">
+        </button>
+        
+        <button onclick="
+            computerMove();
+            gameResult('paper');" class="button-move">
+
+            <img src="img/paper-emoji.png" alt="paper" class="move-image">
+        </button>
+        
+        <button onclick="
+            computerMove();
+            gameResult('scissors');" class="button-move">
+            
+            <img src="img/scissors-emoji.png" alt="scissors" class="move-image">
+        </button>
+
+        <p class="dom-result"></p>
+        <p class="dom-moves"></p>
+        <p class="dom-scores"></p>
+
+        <button onclick="
+            score.win = 0,
+            score.lose = 0,
+            score.tie = 0
+            localStorage.removeItem('myscore')
+        " class="reset-button">Reset</button>
+    
+    </div>
+    
+    <script src="My RPS subfile/js my rps.js">
+       
+
+    </script>
+</body>
+</html>
